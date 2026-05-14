@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_foto3.png.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\foto3.png"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_login_background.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\login_background.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_foto2.png.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\foto2.png"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_ic_launcher_background.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\layout_activity_main.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\drawable_foto1.png.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\drawable\\foto1.png"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.recyclerview.app-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "com.example.recyclerview.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.recyclerview.app-merged_res-28:/layout_item_mahasiswa.xml.flat",
+        "source": "com.example.recyclerview.app-main-30:/layout/item_mahasiswa.xml"
+    },
+    {
+        "merged": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-merged_res-28:\\layout_item_mahasiswa.xml.flat",
+        "source": "D:\\Gradle_Cache\\daemon\\8.7\\com.example.recyclerview.app-main-30:\\layout\\item_mahasiswa.xml"
+    }
+]

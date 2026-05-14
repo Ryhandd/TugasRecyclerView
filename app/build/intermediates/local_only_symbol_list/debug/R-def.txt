@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color bg_light
+color black
+color blue_dark
+color blue_primary
+color orange_200
+color orange_500
+color orange_700
+color white
+drawable foto1
+drawable foto2
+drawable foto3
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable login_background
+id imgFoto
+id recyclerViewMahasiswa
+id tvJurusan
+id tvNama
+id tvNim
+layout activity_main
+layout item_mahasiswa
+mipmap ic_launcher
+mipmap ic_launcher_round
+style Base.Theme.RecyclerView
+style Theme.RecyclerView
