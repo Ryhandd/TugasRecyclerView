@@ -1,4 +1,4 @@
-# Tugas Android: Implementasi RecyclerView (Daftar Mahasiswa)
+# Tugas Pemrograman Mobile: Implementasi RecyclerView (Daftar Mahasiswa)
 
 Proyek ini mendemonstrasikan penggunaan **RecyclerView** untuk menampilkan daftar data secara efisien dalam aplikasi Android. Fokus utama tugas ini adalah pembuatan custom adapter dan pengolahan layout list yang rapi.
 
@@ -33,7 +33,6 @@ Aplikasi menampilkan list data mahasiswa yang mencakup:
 * **Nama:** Rayhand N. U. Wumu
 * **NIM:** 24024010
 * **Kelas:** 4TI1
-* **Semester:** 4
 * **Program Studi:** Teknik Informatika
 
 ---
